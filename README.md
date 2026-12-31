@@ -127,7 +127,7 @@
 </details>
 
 <p align="center">
-  <img src="assets/easter-eggs/little-friends-goodbye.gif" width="100%" alt="A sleepy forest friend and a tiny blue companion waving goodbye beneath the stars" />
+  <img src="assets/easter-eggs/little-friends-goodbye.gif" width="100%" alt="A sleeping forest friend and a little blue companion resting by a sunny seaside" />
   <br />
   <strong>Thanks for visiting my profile!</strong>
   <br />
