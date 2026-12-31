@@ -114,121 +114,129 @@
 
 ---
 
-## 🍃 Forest Side Quests
+## ✨ Hidden in Plain Sight
 
 <p align="center">
-  <sub>Three little visitors are hiding clues around this forest. Pick a character, open its card, and collect the secret words.</sub>
+  <sub>Six pictures. Six small secrets. Click any picture to jump to its clue, then open the reveal.</sub>
 </p>
 
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
-      <img src="assets/easter-eggs/branch-guardian.png" width="125" alt="Wide-eyed forest guardian perched on a branch" />
-      <br /><b>🌳 Branch Guardian</b>
-      <br /><sub>The root of the mystery</sub>
+      <a href="#branch-guardian"><img src="assets/easter-eggs/branch-guardian.png" width="150" alt="Branch Guardian" /></a><br />
+      <b>🌳 Branch Guardian</b>
     </td>
     <td width="33%" align="center" valign="top">
-      <img src="assets/easter-eggs/tiny-messenger.gif" width="92" alt="Animated tiny messenger creature" />
-      <br /><b>🕷️ Tiny Messenger</b>
-      <br /><sub>A little number puzzle</sub>
+      <a href="#tiny-messenger"><img src="assets/easter-eggs/tiny-messenger.gif" width="105" alt="Animated Tiny Messenger" /></a><br />
+      <b>🕷️ Tiny Messenger</b>
     </td>
     <td width="34%" align="center" valign="top">
-      <img src="assets/easter-eggs/ponyo-bucket.jpg" width="220" alt="Ponyo holding a bright green bucket in the sea" />
-      <br /><b>🪣 Ponyo's Bucket</b>
-      <br /><sub>Choose your seaside treasure</sub>
+      <a href="#ponyos-bucket"><img src="assets/easter-eggs/ponyo-bucket.jpg" width="190" alt="Ponyo holding a green bucket" /></a><br />
+      <b>🪣 Ponyo's Bucket</b>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="#totoro-in-the-rain"><img src="assets/characters/totoro-umbrella.gif" width="145" alt="Totoro holding an umbrella in the rain" /></a><br />
+      <b>☔ Totoro in the Rain</b>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="#calcifers-hearth"><img src="assets/characters/calcifer.gif" width="125" alt="Calcifer the little fire" /></a><br />
+      <b>🔥 Calcifer's Hearth</b>
+    </td>
+    <td width="34%" align="center" valign="top">
+      <a href="#soot-sprites-stars"><img src="assets/characters/soot-sprite.gif" width="115" alt="Soot sprite with stars" /></a><br />
+      <b>⭐ Soot Sprite Stars</b>
     </td>
   </tr>
 </table>
 
+<p align="center"><sub>Tip: choose a picture above — each one takes you straight to its own secret.</sub></p>
+
+### 🌳 Branch Guardian
+
 <details>
-  <summary>🌳 <b>Open the Branch Guardian's clue</b></summary>
+  <summary>Open the branch clue</summary>
 
-  <p align="center"><img src="assets/easter-eggs/branch-guardian.png" width="150" alt="The Branch Guardian" /></p>
-
-  > I hold a tree steady, but I am also where every project begins.
+  Every tree needs something hidden beneath the ground. What is it?
 
   <details>
-    <summary>Reveal the first secret word</summary>
-    <p align="center"><b><code>ROOT</code></b></p>
-    <sub>Clue collected: 1 of 3</sub>
+    <summary>Reveal the answer</summary>
+    **ROOT** — every big project starts with a foundation.
+  </details>
+</details>
+
+### 🕷️ Tiny Messenger
+
+<details>
+  <summary>Decode the messenger's number trail</summary>
+
+  `2 → 4 → 8 → 16 → ?`
+
+  <details>
+    <summary>Reveal the answer</summary>
+    **32** — the number doubles at each step.
+  </details>
+</details>
+
+### 🪣 Ponyo's Bucket
+
+<details>
+  <summary>What is Ponyo carrying into the sea?</summary>
+
+  Look at the green bucket in the picture. What would you fill it with?
+
+  <details>
+    <summary>Reveal the little secret</summary>
+    **WAVE** — a tiny reminder to stay curious and go with the flow.
+  </details>
+</details>
+
+### ☔ Totoro in the Rain
+
+<details>
+  <summary>What is the kindest thing about this rainy scene?</summary>
+
+  <details>
+    <summary>Reveal the little secret</summary>
+    **KINDNESS** — a little shelter can make someone's whole day.
+  </details>
+</details>
+
+### 🔥 Calcifer's Hearth
+
+<details>
+  <summary>What keeps a creative heart burning?</summary>
+
+  <details>
+    <summary>Reveal the little secret</summary>
+    **SPARK** — one small idea can light up a whole project.
+  </details>
+</details>
+
+### ⭐ Soot Sprite Stars
+
+<details>
+  <summary>What would a tiny soot sprite collect?</summary>
+
+  <details>
+    <summary>Reveal the little secret</summary>
+    **STARS** — keep looking for small wonders.
   </details>
 </details>
 
 <details>
-  <summary>🕷️ <b>Open the Tiny Messenger's puzzle</b></summary>
-
-  <p align="center"><img src="assets/easter-eggs/tiny-messenger.gif" width="90" alt="The animated Tiny Messenger" /></p>
-
-  **The messenger left this sequence:**
-
-  <p align="center"><b><code>2 → 4 → 8 → 16 → ?</code></b></p>
-
-  What number comes next?
-
-  <details>
-    <summary>Check my answer</summary>
-    Each number doubles. The answer is **32**.
-
-    <p align="center"><b>Second secret word: <code>WING</code></b></p>
-    <sub>Clue collected: 2 of 3</sub>
-  </details>
-</details>
-
-<details>
-  <summary>🪣 <b>Open Ponyo's Bucket — choose your treasure</b></summary>
+  <summary>🎁 I found all six — reveal the hidden message</summary>
 
   <p align="center">
-    <img src="assets/easter-eggs/ponyo-bucket.jpg" width="280" alt="Ponyo holding a bright green bucket" />
+    <img src="assets/characters/ghibli-strip.gif" width="70%" alt="A little animated Ghibli-inspired landscape" />
   </p>
 
-  **Ponyo found three treasures by the sea. Which one would you keep?**
+  **ROOT · 32 · WAVE · KINDNESS · SPARK · STARS**
 
-  <details>
-    <summary>💡 A bucket of ideas</summary>
-    A curious mind can turn a tiny thought into a big project.
+  You found every picture clue! Your reward is a simple one:
 
-    <p><b>Your keepsake:</b> Never stop imagining.</p>
-  </details>
-
-  <details>
-    <summary>💻 A bucket of code</summary>
-    Every experiment teaches you something. Every bug leaves a clue.
-
-    <p><b>Your keepsake:</b> Keep building and debugging.</p>
-  </details>
-
-  <details>
-    <summary>🌊 A bucket of courage</summary>
-    The best adventures begin when you take the first step.
-
-    <p><b>Your keepsake:</b> Keep trying the unfamiliar.</p>
-  </details>
-
-  <details>
-    <summary>Reveal the third secret word</summary>
-    <p align="center"><b><code>WAVE</code></b></p>
-    <sub>Clue collected: 3 of 3</sub>
-  </details>
+  **Stay curious. Keep creating. Share a little kindness.**
 </details>
 
-<details>
-  <summary>🗝️ <b>I collected all three clues — open the Forest Gate</b></summary>
-
-  Put your three words together:
-
-  <p align="center"><b><code>ROOT — WING — WAVE</code></b></p>
-
-  <p align="center"><img src="assets/characters/soot-sprite.gif" width="85" alt="A soot sprite celebrating" /></p>
-
-  **The Forest Gate is open!**
-
-  You have earned the title **Friend of the Forest**.
-
-  Keep exploring, keep learning, and keep building things that make you happy.
-</details>
-
-<p align="center"><sub>🌱 Side quest complete? There may be more little surprises hidden in the source.</sub></p>
-
-<!-- FOREST_SIDEQUEST_01: start with the ROOT. -->
-<!-- FOREST_SIDEQUEST_02: the messenger doubles every step. -->
-<!-- FOREST_SIDEQUEST_03: choose your WAVE and open the forest gate. -->
+<p align="center"><sub>🌙 The best surprises are the little details you almost missed.</sub></p>
