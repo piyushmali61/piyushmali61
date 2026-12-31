@@ -111,3 +111,25 @@
 </details>
 
 <!-- FOREST_EASTER_EGG_04: You made it to the end. Keep shipping kind things. -->
+
+<details>
+  <summary>✨ The soot sprites saved one last little secret for you...</summary>
+
+  <p align="center">
+    <img src="assets/easter-eggs/soot-sprite-secret.gif" width="150" alt="Three tiny soot sprites holding colourful stars, sparkling in the forest" />
+  </p>
+
+  **A little note from the forest:**
+
+  Keep your curiosity bright, your ideas bold, and your code kind. Every great project starts with a tiny spark. 🌟
+
+  <sub>Secret unlocked: **Keeper of Little Sparks**</sub>
+</details>
+
+<p align="center">
+  <img src="assets/easter-eggs/little-friends-goodbye.gif" width="100%" alt="A sleepy forest friend and a tiny blue companion waving goodbye beneath the stars" />
+  <br />
+  <strong>Thanks for visiting my profile!</strong>
+  <br />
+  Keep exploring, keep creating, and see you around — bye! 👋
+</p>
