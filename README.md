@@ -111,3 +111,90 @@
 </details>
 
 <!-- FOREST_EASTER_EGG_04: You made it to the end. Keep shipping kind things. -->
+
+---
+
+## 🍃 Forest Side Quests
+
+<p align="center">
+  <sub>Three new visitors have appeared in the forest. Click each character to reveal its clue.</sub>
+</p>
+
+<details>
+  <summary><img src="assets/easter-eggs/branch-guardian.png" width="64" align="right" alt="Branch Guardian" /> 🌳 <b>The Branch Guardian — wake the watcher</b></summary>
+
+  **The guardian whispers:**
+
+  > Every great idea begins somewhere small. Find the place where a tree holds the ground.
+
+  <p align="center"><b>First fragment:</b> <code>ROOT</code></p>
+
+  <details>
+    <summary>Need a hint?</summary>
+    Think about what keeps a tree standing and connects it to the earth.
+  </details>
+</details>
+
+<details>
+  <summary><img src="assets/easter-eggs/tiny-messenger.gif" width="48" align="right" alt="Animated Tiny Messenger" /> 🕷️ <b>The Tiny Messenger — decode its note</b></summary>
+
+  **The note says:**
+
+  ```text
+  2 → 4 → 8 → 16 → ?
+  ```
+
+  What comes next?
+
+  <details>
+    <summary>Reveal the answer</summary>
+    Each number doubles. The answer is **32**.
+
+    <p align="center"><b>Second fragment:</b> <code>WING</code></p>
+  </details>
+</details>
+
+<details>
+  <summary><img src="assets/easter-eggs/ponyo-bucket.jpg" width="94" align="right" alt="Ponyo with a green bucket" /> 🪣 <b>Ponyo's Bucket — choose what to collect</b></summary>
+
+  What would you collect on a seaside adventure?
+
+  <details>
+    <summary>💡 A bucket of ideas</summary>
+    Keep collecting ideas. The best projects begin with curiosity.
+  </details>
+
+  <details>
+    <summary>💻 A bucket of code</summary>
+    Keep experimenting. Every bug is a clue.
+  </details>
+
+  <details>
+    <summary>🌊 A bucket of courage</summary>
+    Keep trying new things. Progress starts when you begin.
+  </details>
+
+  <p align="center"><b>Third fragment:</b> <code>WAVE</code></p>
+</details>
+
+<details>
+  <summary>🗝️ <b>I've found all three fragments — reveal the Forest Code</b></summary>
+
+  Put the fragments together in the order you discovered them:
+
+  ```text
+  ROOT  +  WING  +  WAVE
+  ```
+
+  <p align="center"><b>ROOT-WING-WAVE</b></p>
+
+  <p align="center">
+    <img src="assets/characters/soot-sprite.gif" width="76" alt="A soot sprite celebrating" />
+  </p>
+
+  **Forest unlocked.** You are officially a Friend of the Forest. Keep building, keep exploring, and leave a little magic in everything you make.
+</details>
+
+<!-- FOREST_SIDEQUEST_01: the guardian says start from the ROOT. -->
+<!-- FOREST_SIDEQUEST_02: the messenger's note doubles every step. -->
+<!-- FOREST_SIDEQUEST_03: the sea always brings another WAVE. -->
