@@ -117,84 +117,118 @@
 ## 🍃 Forest Side Quests
 
 <p align="center">
-  <sub>Three new visitors have appeared in the forest. Click each character to reveal its clue.</sub>
+  <sub>Three little visitors are hiding clues around this forest. Pick a character, open its card, and collect the secret words.</sub>
 </p>
 
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <img src="assets/easter-eggs/branch-guardian.png" width="125" alt="Wide-eyed forest guardian perched on a branch" />
+      <br /><b>🌳 Branch Guardian</b>
+      <br /><sub>The root of the mystery</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <img src="assets/easter-eggs/tiny-messenger.gif" width="92" alt="Animated tiny messenger creature" />
+      <br /><b>🕷️ Tiny Messenger</b>
+      <br /><sub>A little number puzzle</sub>
+    </td>
+    <td width="34%" align="center" valign="top">
+      <img src="assets/easter-eggs/ponyo-bucket.jpg" width="220" alt="Ponyo holding a bright green bucket in the sea" />
+      <br /><b>🪣 Ponyo's Bucket</b>
+      <br /><sub>Choose your seaside treasure</sub>
+    </td>
+  </tr>
+</table>
+
 <details>
-  <summary><img src="assets/easter-eggs/branch-guardian.png" width="64" align="right" alt="Branch Guardian" /> 🌳 <b>The Branch Guardian — wake the watcher</b></summary>
+  <summary>🌳 <b>Open the Branch Guardian's clue</b></summary>
 
-  **The guardian whispers:**
+  <p align="center"><img src="assets/easter-eggs/branch-guardian.png" width="150" alt="The Branch Guardian" /></p>
 
-  > Every great idea begins somewhere small. Find the place where a tree holds the ground.
-
-  <p align="center"><b>First fragment:</b> <code>ROOT</code></p>
+  > I hold a tree steady, but I am also where every project begins.
 
   <details>
-    <summary>Need a hint?</summary>
-    Think about what keeps a tree standing and connects it to the earth.
+    <summary>Reveal the first secret word</summary>
+    <p align="center"><b><code>ROOT</code></b></p>
+    <sub>Clue collected: 1 of 3</sub>
   </details>
 </details>
 
 <details>
-  <summary><img src="assets/easter-eggs/tiny-messenger.gif" width="48" align="right" alt="Animated Tiny Messenger" /> 🕷️ <b>The Tiny Messenger — decode its note</b></summary>
+  <summary>🕷️ <b>Open the Tiny Messenger's puzzle</b></summary>
 
-  **The note says:**
+  <p align="center"><img src="assets/easter-eggs/tiny-messenger.gif" width="90" alt="The animated Tiny Messenger" /></p>
 
-  ```text
-  2 → 4 → 8 → 16 → ?
-  ```
+  **The messenger left this sequence:**
 
-  What comes next?
+  <p align="center"><b><code>2 → 4 → 8 → 16 → ?</code></b></p>
+
+  What number comes next?
 
   <details>
-    <summary>Reveal the answer</summary>
+    <summary>Check my answer</summary>
     Each number doubles. The answer is **32**.
 
-    <p align="center"><b>Second fragment:</b> <code>WING</code></p>
+    <p align="center"><b>Second secret word: <code>WING</code></b></p>
+    <sub>Clue collected: 2 of 3</sub>
   </details>
 </details>
 
 <details>
-  <summary><img src="assets/easter-eggs/ponyo-bucket.jpg" width="94" align="right" alt="Ponyo with a green bucket" /> 🪣 <b>Ponyo's Bucket — choose what to collect</b></summary>
+  <summary>🪣 <b>Open Ponyo's Bucket — choose your treasure</b></summary>
 
-  What would you collect on a seaside adventure?
+  <p align="center">
+    <img src="assets/easter-eggs/ponyo-bucket.jpg" width="280" alt="Ponyo holding a bright green bucket" />
+  </p>
+
+  **Ponyo found three treasures by the sea. Which one would you keep?**
 
   <details>
     <summary>💡 A bucket of ideas</summary>
-    Keep collecting ideas. The best projects begin with curiosity.
+    A curious mind can turn a tiny thought into a big project.
+
+    <p><b>Your keepsake:</b> Never stop imagining.</p>
   </details>
 
   <details>
     <summary>💻 A bucket of code</summary>
-    Keep experimenting. Every bug is a clue.
+    Every experiment teaches you something. Every bug leaves a clue.
+
+    <p><b>Your keepsake:</b> Keep building and debugging.</p>
   </details>
 
   <details>
     <summary>🌊 A bucket of courage</summary>
-    Keep trying new things. Progress starts when you begin.
+    The best adventures begin when you take the first step.
+
+    <p><b>Your keepsake:</b> Keep trying the unfamiliar.</p>
   </details>
 
-  <p align="center"><b>Third fragment:</b> <code>WAVE</code></p>
+  <details>
+    <summary>Reveal the third secret word</summary>
+    <p align="center"><b><code>WAVE</code></b></p>
+    <sub>Clue collected: 3 of 3</sub>
+  </details>
 </details>
 
 <details>
-  <summary>🗝️ <b>I've found all three fragments — reveal the Forest Code</b></summary>
+  <summary>🗝️ <b>I collected all three clues — open the Forest Gate</b></summary>
 
-  Put the fragments together in the order you discovered them:
+  Put your three words together:
 
-  ```text
-  ROOT  +  WING  +  WAVE
-  ```
+  <p align="center"><b><code>ROOT — WING — WAVE</code></b></p>
 
-  <p align="center"><b>ROOT-WING-WAVE</b></p>
+  <p align="center"><img src="assets/characters/soot-sprite.gif" width="85" alt="A soot sprite celebrating" /></p>
 
-  <p align="center">
-    <img src="assets/characters/soot-sprite.gif" width="76" alt="A soot sprite celebrating" />
-  </p>
+  **The Forest Gate is open!**
 
-  **Forest unlocked.** You are officially a Friend of the Forest. Keep building, keep exploring, and leave a little magic in everything you make.
+  You have earned the title **Friend of the Forest**.
+
+  Keep exploring, keep learning, and keep building things that make you happy.
 </details>
 
-<!-- FOREST_SIDEQUEST_01: the guardian says start from the ROOT. -->
-<!-- FOREST_SIDEQUEST_02: the messenger's note doubles every step. -->
-<!-- FOREST_SIDEQUEST_03: the sea always brings another WAVE. -->
+<p align="center"><sub>🌱 Side quest complete? There may be more little surprises hidden in the source.</sub></p>
+
+<!-- FOREST_SIDEQUEST_01: start with the ROOT. -->
+<!-- FOREST_SIDEQUEST_02: the messenger doubles every step. -->
+<!-- FOREST_SIDEQUEST_03: choose your WAVE and open the forest gate. -->
