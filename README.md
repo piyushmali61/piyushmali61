@@ -34,7 +34,18 @@
 ## ✨ Tech Stack
 
 <p align="center">
-  <img src="assets/tech-stack.svg" width="100%" alt="Technology cards showing my programming languages, frontend, backend, databases and tools" />
+  <img src="https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Prisma-111827?style=for-the-badge&logo=prisma&logoColor=FFFFFF" alt="Prisma" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-111827?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-111827?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
+  <img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
 </p>
 
 ## 🚀 Featured Projects
@@ -101,10 +112,10 @@
 
 <table>
   <tr>
-    <td width="40%" valign="middle">
+    <td width="34%" valign="middle">
       <img src="assets/stats.svg" width="100%" alt="Piyush Mali's GitHub statistics" />
     </td>
-    <td width="30%" valign="middle">
+    <td width="33%" valign="middle">
       <img src="assets/languages.svg" width="100%" alt="Most used programming languages" />
     </td>
     <td width="30%" valign="middle">
