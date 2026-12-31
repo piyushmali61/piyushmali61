@@ -114,8 +114,14 @@
 
 ---
 
-## ✨ Hidden in Plain Sight
+## ✨ Hidden Ghibli Collection
 
+<p align="center">
+  <img src="https://media1.tenor.com/m/vZGMt7IIcRMAAAAd/ghibli-studio-ghibli.gif" width="62%" alt="Animated forest walk with purple flowers" />
+</p>
+<p align="center">
+  <sub>Animated forest-walk GIF by <a href="https://tenor.com/view/ghibli-studio-ghibli-anime-animation-animations-gif-13659853865385226515">Ttrafferz on Tenor</a>.</sub>
+</p>
 <p align="center">
   <sub>Six pictures. Six small secrets. Click any picture to jump to its clue, then open the reveal.</sub>
 </p>
