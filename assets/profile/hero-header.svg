@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="164" viewBox="0 0 1200 164" role="img" aria-label="Welcome to My Profile. Piyush Mali, Frontend &amp; Full-Stack Developer, Computer Engineering Student.">
+  <title>Welcome to My Profile — Piyush Mali</title>
+  <defs>
+    <radialGradient id="hglow" cx="50%" cy="38%" r="45%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hlL" x1="0%" x2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="hlR" x1="0%" x2="100%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .tw{animation:tw 3.2s ease-in-out infinite}
+    .tw2{animation:tw 3.2s ease-in-out 1.2s infinite}
+    @keyframes tw{0%,100%{opacity:.95;transform:scale(1)}50%{opacity:.45;transform:scale(.82)}}
+    .bob{animation:bob 3.6s ease-in-out infinite}
+    @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.5px)}}
+    .lf{animation:lf 6s ease-in-out infinite}
+    .lf2{animation:lf 7s ease-in-out 1.5s infinite}
+    @keyframes lf{0%,100%{transform:translate(0,0) rotate(0deg);opacity:.85}50%{transform:translate(6px,5px) rotate(14deg);opacity:.55}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <rect width="1200" height="164" fill="#0D1117"/>
+  <rect width="1200" height="164" fill="url(#hglow)"/>
+
+  <!-- Drifting Ghibli leaves (outer static translate, inner animated!) -->
+  <g transform="translate(210 28) rotate(-25)">
+    <path class="lf" d="M0 6C5-1 14-1 18 6C14 13 5 13 0 6Z" fill="#65A30D" opacity=".82"/>
+  </g>
+  <g transform="translate(965 26) rotate(28)">
+    <path class="lf2" d="M0 6C5-1 13-1 17 6C13 13 5 13 0 6Z" fill="#84CC16" opacity=".78"/>
+  </g>
+  <g transform="translate(115 92) rotate(18)">
+    <path class="lf2" d="M0 5C4-1 11-1 14 5C11 11 4 11 0 5Z" fill="#4D7C0F" opacity=".72"/>
+  </g>
+  <g transform="translate(1062 84) rotate(-32)">
+    <path class="lf" d="M0 5C4-1 11-1 14 5C11 11 4 11 0 5Z" fill="#65A30D" opacity=".72"/>
+  </g>
+
+  <!-- Mini Totoro line-art emblem (outer static translate, inner bob!) -->
+  <g transform="translate(579 4)">
+    <g class="bob" fill="none" stroke="#F5F0EB" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M13 14 L12 4 L17 11 M29 14 L30 4 L25 11"/>
+      <path d="M9 31 C7 22 12 12 21 12 C30 12 35 22 33 31 C33 33 30 34 21 34 C12 34 9 33 9 31 Z" fill="#131522"/>
+      <ellipse cx="21" cy="27.5" rx="8.5" ry="5.5" fill="#131522" stroke="#C4B5FD" stroke-width="1.1"/>
+      <circle cx="16.5" cy="19.5" r="1.4" fill="#F5F0EB" stroke="none"/>
+      <circle cx="25.5" cy="19.5" r="1.4" fill="#F5F0EB" stroke="none"/>
+      <path d="M19.5 21.2 Q21 22.4 22.5 21.2" stroke-width="1.3"/>
+      <path d="M7 22 L12 23 M6.5 25.5 L12 25.5 M35 22 L30 23 M35.5 25.5 L30 25.5" stroke-width="1.2"/>
+      <path d="M18 26.2 L19.5 25 L21 26.2 M22 26.2 L23.5 25 L25 26.2" stroke="#C4B5FD" stroke-width="1.1"/>
+    </g>
+  </g>
+
+  <!-- Flanking 4-point sparkles -->
+  <g transform="translate(275 68)">
+    <g class="tw">
+      <path d="M0-14 Q2-2 14 0 Q2 2 0 14 Q-2 2 -14 0 Q-2-2 0-14Z" fill="none" stroke="#C4B5FD" stroke-width="1.7"/>
+      <circle cx="0" cy="0" r="2.2" fill="#E9D5FF"/>
+    </g>
+  </g>
+  <g transform="translate(925 68)">
+    <g class="tw2">
+      <path d="M0-12 Q1.8-1.8 12 0 Q1.8 1.8 0 12 Q-1.8 1.8 -12 0 Q-1.8-1.8 0-12Z" fill="none" stroke="#C4B5FD" stroke-width="1.7"/>
+      <circle cx="0" cy="0" r="2" fill="#E9D5FF"/>
+    </g>
+  </g>
+
+  <!-- Welcome title in literary serif -->
+  <text x="600" y="84" text-anchor="middle" font-family="Georgia,'Times New Roman',Cambria,serif" font-size="50" font-weight="700" letter-spacing="1.2" fill="#F5F0EB">Welcome to My Profile</text>
+
+  <!-- Flanking lines + PIYUSH MALI -->
+  <rect x="275" y="114" width="180" height="1.4" rx="0.7" fill="url(#hlL)"/>
+  <text x="600" y="121" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="8" fill="#D8CEFF">PIYUSH MALI</text>
+  <rect x="745" y="114" width="180" height="1.4" rx="0.7" fill="url(#hlR)"/>
+
+  <!-- Subtitle -->
+  <text x="600" y="149" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0.4" fill="#B6BCD4">Frontend &amp; Full-Stack Developer  ·  Computer Engineering Student</text>
+</svg>

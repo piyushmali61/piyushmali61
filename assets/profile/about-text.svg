@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="196" viewBox="0 0 600 196" role="img" aria-label="About Piyush Mali">
+  <title>About Me</title>
+  <defs>
+    <linearGradient id="vbar" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="196" fill="#0D1117"/>
+  <rect x="8" y="16" width="3.5" height="162" rx="1.75" fill="url(#vbar)"/>
+  <g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18.5" font-weight="400" fill="#DDE2F2">
+    <text x="28" y="42">A Computer Engineering student and builder who loves</text>
+    <text x="28" y="69">creating useful, user-focused products — from clean</text>
+    <text x="28" y="96">interfaces and design systems to reliable APIs, databases</text>
+    <text x="28" y="123">and deployment. I enjoy solving real problems, leading</text>
+    <text x="28" y="150">teams, and turning ideas into production-ready</text>
+    <text x="28" y="177">applications.</text>
+  </g>
+</svg>

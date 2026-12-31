@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36" role="img" aria-label="Leadership and Education">
+  <title>Leadership &amp; Education</title>
+  <g transform="translate(2 5)" fill="#A78BFA">
+    <circle cx="9" cy="7" r="3.2"/><path d="M3 18c0-3 2.7-5 6-5s6 2 6 5v1H3z"/>
+    <circle cx="17" cy="8.5" r="2.4" opacity=".8"/><path d="M15.8 18c.2-2.2 1.4-3.7 3.2-4.2 1.7.4 3 1.8 3 4.2v1h-6.2z" opacity=".8"/>
+  </g>
+  <text x="34" y="23" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="700" fill="#F5F5FA">Leadership</text>
+  <rect x="0" y="32" width="516" height="1" fill="#23243B"/>
+  <path transform="translate(534 5)" fill="#A78BFA" d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3z M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/>
+  <text x="568" y="23" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="700" fill="#F5F5FA">Education</text>
+  <rect x="534" y="32" width="474" height="1" fill="#23243B"/>
+</svg>

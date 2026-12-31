@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40" role="img" aria-label="Tech Stack">
+  <title>Tech Stack</title>
+  <g transform="translate(2 6)" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></g>
+  <text x="34" y="24" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="700" fill="#F5F5FA">Tech Stack</text>
+  <rect x="0" y="34" width="1200" height="1" fill="#23243B"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="208" viewBox="0 0 420 208" role="img" aria-label="Vice President, SSBT Ignite">
+  <title>Leadership — Vice President, SSBT Ignite</title>
+  <defs>
+    <radialGradient id="fglow" cx="50%" cy="60%" r="55%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="420" height="208" fill="#0D1117"/>
+  <rect x="1" y="1" width="418" height="206" rx="14" fill="#131522" stroke="#2B2B45" stroke-width="1.4"/>
+  <!-- Cute flame emblem -->
+  <circle cx="44" cy="48" r="28" fill="url(#fglow)"/>
+  <path d="M44 24 C47 34 59 38 59 52 C59 61 52 67 44 67 C36 67 29 61 29 52 C29 44 34 39 36 33 C37 38 40 39 40 39 C40 33 42 28 44 24Z" fill="#F97316"/>
+  <path d="M44 37 C46 43 52 46 52 54 C52 59 48.5 63 44 63 C39.5 63 36 59 36 54 C36 49 41 44 44 37Z" fill="#FDE047"/>
+  <text x="82" y="39" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#F5F5FA">Vice President, SSBT Ignite</text>
+  <text x="82" y="59" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#C4C9DF">Entrepreneurship &amp; Innovation Cell</text>
+  <text x="82" y="77" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8E94B2">SSBT COET, Jalgaon  ·  2026 – Present</text>
+  <line x1="22" y1="96" x2="398" y2="96" stroke="#24253D" stroke-width="1"/>
+  <!-- Checkmark bullet 1 -->
+  <circle cx="32" cy="116" r="8" fill="#2A214A" stroke="#8B5CF6" stroke-width="1.2"/>
+  <path d="M28.2 116 L31 118.8 L35.8 113.5" fill="none" stroke="#C4B5FD" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.2" fill="#D4D8EA">
+    <text x="50" y="120">Co-lead a 28-member student team across</text>
+    <text x="50" y="136">technical, events, startup, creative, social</text>
+    <text x="50" y="152">media and documentation wings.</text>
+  </g>
+  <!-- Checkmark bullet 2 -->
+  <circle cx="32" cy="171" r="8" fill="#2A214A" stroke="#8B5CF6" stroke-width="1.2"/>
+  <path d="M28.2 171 L31 173.8 L35.8 168.5" fill="none" stroke="#C4B5FD" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.2" fill="#D4D8EA">
+    <text x="50" y="175">Lead the cell's technology work, including the</text>
+    <text x="50" y="191">digital platform and SQL Quest project.</text>
+  </g>
+</svg>

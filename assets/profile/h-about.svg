@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40" role="img" aria-label="About Me">
+  <title>About Me</title>
+  <path transform="translate(2 5) scale(0.95)" fill="#A78BFA" d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z"/>
+  <text x="34" y="24" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="700" fill="#F5F5FA">About Me</text>
+  <rect x="0" y="34" width="1200" height="1" fill="#23243B"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40" role="img" aria-label="Featured Projects">
+  <title>Featured Projects</title>
+  <g transform="translate(1 7)" fill="none" stroke="#A78BFA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-6 5 6 5M16 6l6 5-6 5M13.5 3l-3 16"/></g>
+  <text x="34" y="24" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="700" fill="#F5F5FA">Featured Projects</text>
+  <rect x="0" y="34" width="1200" height="1" fill="#23243B"/>
+</svg>

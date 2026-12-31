@@ -1,28 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="236" viewBox="0 0 600 236" role="img" aria-label="Most Used Languages">
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="196" viewBox="0 0 330 196" role="img" aria-label="Most Used Languages">
   <title>Most Used Languages</title>
-  <style>.f{opacity:0;animation:f .7s ease-out forwards}@keyframes f{to{opacity:1}}@media (prefers-reduced-motion: reduce){.f{animation:none;opacity:1}}</style>
-  <rect x=".5" y=".5" width="599" height="235" rx="14" fill="#14171C" stroke="#292E36"/>
-  <rect x="28" y="26" width="4" height="20" rx="2" fill="#8B5CF6"/>
-  <text x="42" y="42" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#F5F5F5">Most Used Languages</text>
-  <text x="572" y="42" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#A0A7B4" text-anchor="end">by code size · public repos</text>
-  <clipPath id="bar"><rect x="28" y="70" width="544" height="12" rx="6"/></clipPath>
-  <g clip-path="url(#bar)"><rect x="28.0" y="70" width="221.6" height="12" fill="#3178c6"/><rect x="249.6" y="70" width="184.8" height="12" fill="#A97BFF"/><rect x="434.5" y="70" width="84.6" height="12" fill="#e34c26"/><rect x="519.0" y="70" width="24.0" height="12" fill="#663399"/><rect x="543.0" y="70" width="14.6" height="12" fill="#f1e05a"/><rect x="557.6" y="70" width="6.4" height="12" fill="#3572A5"/></g>
-  <g class="f" style="animation-delay:0.00s"><circle cx="34" cy="112" r="6" fill="#3178c6"/>
-    <text x="48" y="116" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#F5F5F5">TypeScript</text>
-    <text x="278" y="116" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#A0A7B4" text-anchor="end">40.7%</text></g>
-  <g class="f" style="animation-delay:0.08s"><circle cx="314" cy="112" r="6" fill="#A97BFF"/>
-    <text x="328" y="116" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#F5F5F5">Kotlin</text>
-    <text x="558" y="116" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#A0A7B4" text-anchor="end">34.0%</text></g>
-  <g class="f" style="animation-delay:0.16s"><circle cx="34" cy="146" r="6" fill="#e34c26"/>
-    <text x="48" y="150" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#F5F5F5">HTML</text>
-    <text x="278" y="150" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#A0A7B4" text-anchor="end">15.5%</text></g>
-  <g class="f" style="animation-delay:0.24s"><circle cx="314" cy="146" r="6" fill="#663399"/>
-    <text x="328" y="150" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#F5F5F5">CSS</text>
-    <text x="558" y="150" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#A0A7B4" text-anchor="end">4.4%</text></g>
-  <g class="f" style="animation-delay:0.32s"><circle cx="34" cy="180" r="6" fill="#f1e05a"/>
-    <text x="48" y="184" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#F5F5F5">JavaScript</text>
-    <text x="278" y="184" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#A0A7B4" text-anchor="end">2.7%</text></g>
-  <g class="f" style="animation-delay:0.40s"><circle cx="314" cy="180" r="6" fill="#3572A5"/>
-    <text x="328" y="184" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#F5F5F5">Python</text>
-    <text x="558" y="184" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#A0A7B4" text-anchor="end">1.2%</text></g>
+  <defs>
+    <linearGradient id="lgbar" x1="0" x2="1">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="330" height="196" fill="#0D1117"/>
+  <rect x="1" y="1" width="328" height="194" rx="14" fill="#131522" stroke="#2B2B45" stroke-width="1.4"/>
+  <text x="22" y="34" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#C084FC">Most Used Languages</text>
+  <g>
+      <circle cx="28" cy="63.5" r="4.5" fill="#3178C6"/>
+      <text x="41" y="68" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#E2E5F2">TypeScript</text>
+      <rect x="128" y="58.5" width="148" height="9" rx="4.5" fill="#212238"/>
+      <rect x="128" y="58.5" width="148.0" height="9" rx="4.5" fill="url(#lgbar)"/>
+      <text x="310" y="68" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.2" fill="#C4C9DF" text-anchor="end">41%</text>
+    </g>
+  <g>
+      <circle cx="28" cy="90" r="4.5" fill="#A97BFF"/>
+      <text x="41" y="94.5" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#E2E5F2">Kotlin</text>
+      <rect x="128" y="85" width="148" height="9" rx="4.5" fill="#212238"/>
+      <rect x="128" y="85" width="123.4" height="9" rx="4.5" fill="url(#lgbar)"/>
+      <text x="310" y="94.5" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.2" fill="#C4C9DF" text-anchor="end">34%</text>
+    </g>
+  <g>
+      <circle cx="28" cy="116.5" r="4.5" fill="#F97316"/>
+      <text x="41" y="121" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#E2E5F2">HTML</text>
+      <rect x="128" y="111.5" width="148" height="9" rx="4.5" fill="#212238"/>
+      <rect x="128" y="111.5" width="56.5" height="9" rx="4.5" fill="url(#lgbar)"/>
+      <text x="310" y="121" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.2" fill="#C4C9DF" text-anchor="end">16%</text>
+    </g>
+  <g>
+      <circle cx="28" cy="143" r="4.5" fill="#C084FC"/>
+      <text x="41" y="147.5" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#E2E5F2">CSS</text>
+      <rect x="128" y="138" width="148" height="9" rx="4.5" fill="#212238"/>
+      <rect x="128" y="138" width="16.0" height="9" rx="4.5" fill="url(#lgbar)"/>
+      <text x="310" y="147.5" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.2" fill="#C4C9DF" text-anchor="end">4%</text>
+    </g>
+  <g>
+      <circle cx="28" cy="169.5" r="4.5" fill="#F7DF1E"/>
+      <text x="41" y="174" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#E2E5F2">JavaScript</text>
+      <rect x="128" y="164.5" width="148" height="9" rx="4.5" fill="#212238"/>
+      <rect x="128" y="164.5" width="9.7" height="9" rx="4.5" fill="url(#lgbar)"/>
+      <text x="310" y="174" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.2" fill="#C4C9DF" text-anchor="end">3%</text>
+    </g>
 </svg>
