@@ -11,9 +11,9 @@
 
 ### `> whoami`
 
-Computer Engineering student at SSBT COET, Jalgaon (class of 2029) and Vice President of **SSBT Ignite E-Cell**. I build full-stack products end to end, from UI and APIs to databases, auth and deployment. Currently open to **internships**.
+Computer Engineering student at SSBT COET, Jalgaon (class of 2029) and Vice President of **[SSBT Ignite E-Cell](https://ssbt-ignite.in/)**, where I co-lead a 28-member team and head its technology work. I build full-stack products end to end — from responsive UI and APIs to databases, secure auth and deployment. Open to **Frontend / Full-Stack roles & internships** (remote or relocate).
 
-<img src="assets/tech-stack.svg" width="100%" alt="Tech stack: TypeScript, JavaScript, Kotlin, SQL, React, Next.js, Node.js, Express, Prisma, PostgreSQL, SQLite, Three.js, Tailwind CSS, Jetpack Compose, Capacitor, Tauri, Vitest, GitHub Actions, Vercel, Render" />
+<img src="assets/tech-stack.svg" width="100%" alt="Tech stack: Languages: TypeScript, JavaScript, Kotlin, SQL, HTML5, CSS; Frontend: React, Next.js, Vite, Tailwind CSS, Three.js, Framer Motion; Backend: Node.js, Express, REST APIs, Prisma, NextAuth / JWT; Databases: PostgreSQL, SQLite, sql.js (WebAssembly); Mobile &amp; Desktop: Android, Jetpack Compose, Capacitor, Tauri; Testing &amp; Tools: Vitest, Git, GitHub, GitHub Actions; Cloud &amp; Deploy: Vercel, Render, GitHub Pages, Neon Postgres" />
 
 ### `> ls ./projects`
 
@@ -33,8 +33,28 @@ Computer Engineering student at SSBT COET, Jalgaon (class of 2029) and Vice Pres
 | [AstraRide](https://github.com/piyushmali61/bike-ride-project) | Android convoy intercom with an offline Bluetooth LE mesh chat (beta, co-built with Aayush Jivan Chaudhari) | Kotlin · Compose · Nearby |
 | [IPL Auction](https://github.com/piyushmali61/ipl-auction) | Live auction dashboard with Excel import and Google Sheets sync | JS · Apps Script |
 | [SSBT Portal](https://piyushmali61.github.io/FIRST-DEMO-THEMEE-PROJECET/) | Mobile-first student portal with 10 themes (demo data) | HTML · CSS · JS |
-| [SSBT Ignite Platform](https://ssbt-ignite-portfolio.vercel.app/) | Official E-Cell platform with an admin panel (sole developer) | Next.js · Prisma · Postgres |
+| [SSBT Ignite Platform](https://ssbt-ignite-portfolio.vercel.app/) | Official E-Cell platform with 6 themes, 3D ID cards & admin panel (sole developer) | Next.js · Prisma · Postgres |
 | [HEC Event Site](https://hec.ssbt-ignite.in/) | Harry Potter–themed event portal with Google sign-in (co-built) | React · Express · SQLite |
+
+### `> a little animated corner`
+
+<p align="center">
+  <img src="assets/characters/ghibli-strip.gif" width="500" alt="Animated Ghibli-style forest strip" />
+</p>
+
+<p align="center">
+  <img src="assets/characters/totoro-umbrella.gif" width="170" alt="Totoro under an umbrella" />
+  &nbsp;&nbsp;
+  <img src="assets/characters/calcifer.gif" width="150" alt="Calcifer flickering" />
+  &nbsp;&nbsp;
+  <img src="assets/characters/soot-sprite.gif" width="125" alt="Soot sprite with stars" />
+</p>
+
+<p align="center">
+  <img src="assets/characters/pixel-walker.gif" width="155" alt="Pixel character walking" />
+  &nbsp;&nbsp;
+  <img src="assets/characters/doraemon-scene.gif" width="210" alt="Ponyo and Sosuke animated scene" />
+</p>
 
 ### `> git log --stats`
 
