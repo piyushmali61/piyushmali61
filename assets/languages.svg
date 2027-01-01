@@ -28,7 +28,7 @@
       <text x="41" y="121" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#E2E5F2">HTML</text>
       <rect x="128" y="111.5" width="148" height="9" rx="4.5" fill="#212238"/>
       <rect x="128" y="111.5" width="56.5" height="9" rx="4.5" fill="url(#lgbar)"/>
-      <text x="310" y="121" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.2" fill="#C4C9DF" text-anchor="end">16%</text>
+      <text x="310" y="121" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.2" fill="#C4C9DF" text-anchor="end">15%</text>
     </g>
   <g>
       <circle cx="28" cy="143" r="4.5" fill="#663399"/>
@@ -41,7 +41,7 @@
       <circle cx="28" cy="169.5" r="4.5" fill="#f1e05a"/>
       <text x="41" y="174" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#E2E5F2">JavaScript</text>
       <rect x="128" y="164.5" width="148" height="9" rx="4.5" fill="#212238"/>
-      <rect x="128" y="164.5" width="9.7" height="9" rx="4.5" fill="url(#lgbar)"/>
+      <rect x="128" y="164.5" width="11.2" height="9" rx="4.5" fill="url(#lgbar)"/>
       <text x="310" y="174" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.2" fill="#C4C9DF" text-anchor="end">3%</text>
     </g>
 </svg>
